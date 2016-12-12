@@ -40,7 +40,7 @@
 
 ## Hardware
 
-  * Minituarized imix (with fewer features, of course). Perhaps USB-fob form-factor
+  * Minituarized imix (with fewer features, of course). Perhaps Particle Proton form factor.
 
 ## Research
 
