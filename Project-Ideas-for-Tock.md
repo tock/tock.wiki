@@ -40,7 +40,7 @@
 
 ## Hardware
 
-  * Minituarized
+  * Minituarized imix (with fewer features, of course). Perhaps USB-fob form-factor
 
 ## Research
 
