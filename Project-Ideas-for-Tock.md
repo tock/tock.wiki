@@ -1,15 +1,9 @@
 ## Applications
-
   * End-to-end test-bed deployment
-
   * Smart-watch
-
     * Pedometer
-
     * Health monitor
-
     * ...
-
   * FIDO U2F fob
 
 ## Drivers
@@ -20,39 +14,24 @@
 ## SAM4L Drivers
   * DAC
 
-
 ## Infrastructure
-
   * Port LLVM with PIC support to Rust
-
   * Run kernel directly in interrupt handling context
-
   * Port to STM32 (basis for Nucleo)
-
   * Port to non-ARM architectures (e.g. RISC-V, AVR, ...)
-
   * Linux/x86 runtime for testing
-
   * Process deployment
-
     * Radio/propagation scheme
-
     * Signature scheme
+  * Tock software bootloader for SAM4L written in Rust.
 
 ## Hardware
-
   * Minituarized imix (with fewer features, of course). Perhaps Particle Photon form factor.
 
 ## Research
-
   * Kernel "processes"
-
   * Jumbo-capsules (independent kernel threads, each isolated internally with capsules)
-
   * Access control strategies
-
     * In the kernel
-
       * Information-flow-control in capsules
-
     * For processes
