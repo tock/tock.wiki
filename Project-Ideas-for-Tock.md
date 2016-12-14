@@ -13,6 +13,7 @@
 
 ## SAM4L Drivers
   * DAC
+  * Internal Flash
 
 ## Infrastructure
   * Port LLVM with PIC support to Rust
