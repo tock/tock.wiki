@@ -16,7 +16,7 @@
 
 ## SAM4L Drivers
   * DAC
-  * Internal Flash
+  * ~~Internal Flash~~ (https://github.com/helena-project/tock/blob/master/chips/sam4l/src/flashcalw.rs)
 
 ## Infrastructure
   * Port LLVM with PIC support to Rust
