@@ -16,6 +16,8 @@
 
 ## SAM4L Drivers
   * DAC
+  * SPI Slave
+  * PWM
   * ~~Internal Flash~~ (https://github.com/helena-project/tock/blob/master/chips/sam4l/src/flashcalw.rs)
 
 ## Infrastructure
