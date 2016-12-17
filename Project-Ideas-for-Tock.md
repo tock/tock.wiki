@@ -32,7 +32,7 @@
   * Tock software bootloader for SAM4L written in Rust.
 
 ## Hardware
-  * Minituarized imix (with fewer features, of course). Perhaps Particle Photon form factor.
+  * ~~Minituarized imix (with fewer features, of course). Perhaps Particle Photon form factor.~~ (https://github.com/helena-project/tock/tree/master/boards/hail)
 
 ## Research
   * Kernel "processes"
