@@ -20,6 +20,9 @@
   * PWM
   * ~~Internal Flash~~ (https://github.com/helena-project/tock/blob/master/chips/sam4l/src/flashcalw.rs)
 
+## TockOS Features
+  * Better type for handling buffers in drivers/capsules: https://github.com/helena-project/tock/issues/91
+
 ## Infrastructure
   * Port LLVM with PIC support to Rust
   * Run kernel directly in interrupt handling context
