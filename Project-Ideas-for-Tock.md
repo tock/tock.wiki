@@ -22,6 +22,7 @@
 
 ## TockOS Features
   * Better type for handling buffers in drivers/capsules: https://github.com/helena-project/tock/issues/91
+  * Respawn processes on faults or other conditions: https://github.com/helena-project/tock/issues/66 https://github.com/helena-project/tock/issues/146
 
 ## Infrastructure
   * Port LLVM with PIC support to Rust
