@@ -25,6 +25,7 @@
   * Respawn processes on faults or other conditions: https://github.com/helena-project/tock/issues/66 https://github.com/helena-project/tock/issues/146
 
 ## Infrastructure
+  * VM with Tock and toolchain installed https://github.com/helena-project/tock/issues/109
   * Port LLVM with PIC support to Rust
   * Run kernel directly in interrupt handling context
   * Port to STM32 (basis for Nucleo)
