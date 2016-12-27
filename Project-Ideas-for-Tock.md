@@ -19,6 +19,7 @@
   * SPI Slave
   * PWM
   * ~~Internal Flash~~ (https://github.com/helena-project/tock/blob/master/chips/sam4l/src/flashcalw.rs)
+  * ADC Continuous
 
 ## TockOS Features
   * Better type for handling buffers in drivers/capsules: https://github.com/helena-project/tock/issues/91
