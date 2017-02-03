@@ -21,6 +21,8 @@
   * PWM
   * ~~Internal Flash~~ (https://github.com/helena-project/tock/blob/master/chips/sam4l/src/flashcalw.rs)
   * ADC Continuous
+  * Fix large transactions in USART SPI
+  * Add read_bytes() to SPI to support large reads
 
 ## TockOS Features
   * Better type for handling buffers in drivers/capsules: https://github.com/helena-project/tock/issues/91
