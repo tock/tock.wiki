@@ -10,6 +10,8 @@
   * FIDO U2F fob
 
 ## Drivers
+  * 6lowpan
+  * Port open-source Nest Thread implementation
   * UDP or TCP
   * FAT32/other filesystems
   * Framebuffer
@@ -27,6 +29,7 @@
 ## TockOS Features
   * Better type for handling buffers in drivers/capsules: https://github.com/helena-project/tock/issues/91
   * Respawn processes on faults or other conditions: https://github.com/helena-project/tock/issues/66 https://github.com/helena-project/tock/issues/146 https://github.com/helena-project/tock/blob/0bb4ca1d5aac6efc50e26c1393639a24e478b10f/kernel/src/process.rs#L274
+  * Low power architecture
 
 ## Infrastructure
   * VM with Tock and toolchain installed https://github.com/helena-project/tock/issues/109
@@ -39,6 +42,7 @@
     * Radio/propagation scheme
     * Signature scheme
   * Tock software bootloader for SAM4L written in Rust.
+  * Simulation board target that runs natively on host
 
 ## Hardware
   * ~~Minituarized imix (with fewer features, of course). Perhaps Particle Photon form factor.~~ (https://github.com/helena-project/tock/tree/master/boards/hail)
