@@ -16,6 +16,7 @@
   * FAT32/other filesystems
   * Framebuffer
   * Better bi-directional console driver
+  * Upgrade LED driver so that other capsules can call on() and off()
 
 ## SAM4L Drivers
   * DAC
