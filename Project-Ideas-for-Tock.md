@@ -10,6 +10,7 @@
   - Mobisys
     - Easier to write BLE applications
 - Just a meetup/tutorial (say in the bay area) for whomever?
+  - Looking at Rustconf in Portland.
 - What's the motivating application platform that explains _why_ I want to use Tock?
   1. BLE so you can interact with your phone.
   2. IPv6 so you can do an actual _internet_ of things.
