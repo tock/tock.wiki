@@ -1,3 +1,24 @@
+# Timeline: 6-12 months
+
+## Ideas for implementation
+- RPC and interconnected platforms
+- Low power
+- More networking support
+
+## Growth and Outreach
+- Tutorial/workshop for academics/researchers?
+  - Mobisys
+    - Easier to write BLE applications
+- Just a meetup/tutorial (say in the bay area) for whomever?
+- What's the motivating application platform that explains _why_ I want to use Tock?
+  1. BLE so you can interact with your phone.
+  2. IPv6 so you can do an actual _internet_ of things.
+  3. USB fob.
+
+
+# Project Ideas
+
+
 ## Documentation
   * Write tutorials (there is a list in tutorials folder readme)
 
