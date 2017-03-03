@@ -57,6 +57,7 @@
 ## Infrastructure
   * VM with Tock and toolchain installed https://github.com/helena-project/tock/issues/109
   * Port LLVM with PIC support to Rust
+  * Support CMSIS DSP in userland apps: http://www.keil.com/pack/doc/CMSIS/DSP/html/index.html
   * Run kernel directly in interrupt handling context
   * Port to STM32 (basis for Nucleo)
   * Port to non-ARM architectures (e.g. RISC-V, AVR, ...)
@@ -77,3 +78,4 @@
     * In the kernel
       * Information-flow-control in capsules
     * For processes
+  * Remote Syscalls for a Distributed OS
