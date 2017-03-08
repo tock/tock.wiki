@@ -53,6 +53,7 @@
   * Better type for handling buffers in drivers/capsules: https://github.com/helena-project/tock/issues/91
   * Respawn processes on faults or other conditions: https://github.com/helena-project/tock/issues/66 https://github.com/helena-project/tock/issues/146 https://github.com/helena-project/tock/blob/0bb4ca1d5aac6efc50e26c1393639a24e478b10f/kernel/src/process.rs#L274
   * Low power architecture
+  * Sub kernels. For instance to support a carrier board for hail without defining an entirely new kernel.
 
 ## Infrastructure
   * VM with Tock and toolchain installed https://github.com/helena-project/tock/issues/109
