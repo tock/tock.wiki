@@ -50,6 +50,7 @@
   * Add read_bytes() to SPI to support large reads
 
 ## TockOS Features
+  * Ability to duplicate driver resources. For example, how would we present two SD cards to userland?
   * Better type for handling buffers in drivers/capsules: https://github.com/helena-project/tock/issues/91
   * Respawn processes on faults or other conditions: https://github.com/helena-project/tock/issues/66 https://github.com/helena-project/tock/issues/146 https://github.com/helena-project/tock/blob/0bb4ca1d5aac6efc50e26c1393639a24e478b10f/kernel/src/process.rs#L274
   * Low power architecture
