@@ -1,23 +1,13 @@
-# Timeline: 6-12 months
-
-## Ideas for implementation
-- RPC and interconnected platforms
-- Low power
-- More networking support
+# Ideas
 
 ## Growth and Outreach
-- Tutorial/workshop for academics/researchers?
-  - Mobisys
-    - Easier to write BLE applications
-- Just a meetup/tutorial (say in the bay area) for whomever?
-  - Looking at Rustconf in Portland.
-- What's the motivating application platform that explains _why_ I want to use Tock?
-  1. BLE so you can interact with your phone.
-  2. IPv6 so you can do an actual _internet_ of things.
-  3. USB fob.
+  * Tutorials
+    * Rustconf 2017
+    * SOSP 2017
+    * SenSys 2017
+    * Sensys 2018
 
-
-# Project Ideas
+  * Meetup (say in the bay area) for whomever?
 
 
 ## Documentation
@@ -31,7 +21,8 @@
     * ...
   * FIDO U2F fob
 
-## Drivers
+## Drivers and Software
+  * RPC for multi-MCU platforms
   * 6lowpan
   * Port open-source Nest Thread implementation
   * UDP or TCP
@@ -51,11 +42,11 @@
 
 ## TockOS Features
   * Ability to duplicate driver resources. For example, how would we present two SD cards to userland?
-  * Better type for handling buffers in drivers/capsules: https://github.com/helena-project/tock/issues/91
-  * Respawn processes on faults or other conditions: https://github.com/helena-project/tock/issues/66 https://github.com/helena-project/tock/issues/146 https://github.com/helena-project/tock/blob/0bb4ca1d5aac6efc50e26c1393639a24e478b10f/kernel/src/process.rs#L274
+  * Better type for handling buffers in drivers/capsules: https://github.com/helena-project/tock/issues/91 and https://github.com/tock/tock/issues/418. Want to be more restrictive in app slices.
+  * ~~Respawn processes on faults or other conditions: https://github.com/helena-project/tock/issues/66 https://github.com/helena-project/tock/issues/146 https://github.com/helena-project/tock/blob/0bb4ca1d5aac6efc50e26c1393639a24e478b10f/kernel/src/process.rs#L274~~
   * Low power architecture
   * Sub kernels. For instance to support a carrier board for hail without defining an entirely new kernel.
-  * GPIO toggling as part of the Debug! interface
+  * ~~GPIO toggling as part of the Debug! interface~~
 
 ## Infrastructure
   * VM with Tock and toolchain installed https://github.com/helena-project/tock/issues/109
@@ -68,7 +59,7 @@
   * Process deployment
     * Radio/propagation scheme
     * Signature scheme
-  * Tock software bootloader for SAM4L written in Rust.
+  * ~~Tock software bootloader for SAM4L written in Rust.~~
   * Simulation board target that runs natively on host
 
 ## Hardware
