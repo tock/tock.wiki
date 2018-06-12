@@ -47,6 +47,7 @@
   * Low power architecture
   * Sub kernels. For instance to support a carrier board for hail without defining an entirely new kernel.
   * ~~GPIO toggling as part of the Debug! interface~~
+  * Add hooks to help GDB discover userland processes their symbol files
 
 ## Infrastructure
   * Static analysis https://github.com/tock/tock/issues/517
