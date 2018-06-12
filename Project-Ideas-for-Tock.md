@@ -49,7 +49,9 @@
   * ~~GPIO toggling as part of the Debug! interface~~
 
 ## Infrastructure
+  * Static analysis https://github.com/tock/tock/issues/517
   * VM with Tock and toolchain installed https://github.com/helena-project/tock/issues/109
+    * Something with a script so that it could be edited and re-generated as needed.
   * Port LLVM with PIC support to Rust
   * Support CMSIS DSP in userland apps: http://www.keil.com/pack/doc/CMSIS/DSP/html/index.html
   * Run kernel directly in interrupt handling context
