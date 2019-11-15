@@ -49,6 +49,9 @@
   * Add read_bytes() to SPI to support large reads
 
 ## TockOS Features
+  * Exposing chaining events to userspace.
+    * Sleepwalking-like management for enabling low power.
+    * Security and crypto chaining for moving data through various crypto peripherals.
   * Ability to duplicate driver resources. For example, how would we present two SD cards to userland?
   * Better type for handling buffers in drivers/capsules: https://github.com/helena-project/tock/issues/91 and https://github.com/tock/tock/issues/418. Want to be more restrictive in app slices.
   * ~~Respawn processes on faults or other conditions: https://github.com/helena-project/tock/issues/66 https://github.com/helena-project/tock/issues/146 https://github.com/helena-project/tock/blob/0bb4ca1d5aac6efc50e26c1393639a24e478b10f/kernel/src/process.rs#L274~~
