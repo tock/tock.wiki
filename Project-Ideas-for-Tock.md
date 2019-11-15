@@ -7,8 +7,11 @@
     * SenSys 2017
     * Sensys 2018
 
-  * Meetup (say in the bay area) for whomever?
-
+  * Past TockWorlds
+    * TockWorld 4 (Princeton, 2019)
+    * TockWorld 3 (Berkeley, 2018)
+    * TockWorld 2 (Stanford)
+    * TockWorld 1 (Berkeley)
 
 ## Documentation
   * Write tutorials (there is a list in tutorials folder readme)
