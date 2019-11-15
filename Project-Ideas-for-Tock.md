@@ -10,7 +10,7 @@
     * Rustconf 2017
     * SOSP 2017
     * SenSys 2017
-    * Sensys 2018
+    * SenSys 2018
 
   * Past TockWorlds
     * TockWorld 4 (Princeton, 2019)
