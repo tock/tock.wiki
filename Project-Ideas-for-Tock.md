@@ -1,7 +1,12 @@
 # Ideas
 
 ## Growth and Outreach
-  * Tutorials
+  * Tutorial Ideas
+    * Security Conference (e.g. Usenix Security)
+    * ASPLOS
+    * RISC-V related event
+
+  * Past Tutorials
     * Rustconf 2017
     * SOSP 2017
     * SenSys 2017
