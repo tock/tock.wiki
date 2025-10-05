@@ -37,6 +37,10 @@ git clone https://github.com/tock/libtock-c.git
 ```
 
 ## Four Sections & Session Plan
+- Section I — Understand Tock and its use cases using QEMU (Weeks 1–6)
+- Section II — Tock on Hardware (nRF52840-DK) (Weeks 7–10)
+- Section III — Wireless with 802.15.4 and Thread (Weeks 11–13)
+- Section IV — Security & Delivery (Weeks 14–16)
 
 ### Section I — Understand Tock and its use cases using QEMU (Weeks 1–6)
 
