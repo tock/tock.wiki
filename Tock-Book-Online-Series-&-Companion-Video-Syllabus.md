@@ -44,7 +44,7 @@ git clone https://github.com/tock/libtock-c.git
 
 ### Section I — Understand Tock and its use cases using QEMU (Weeks 1–6)
 
-#### Session 1 — Setup Tock Tooling & First Boot on QEMU (Blink)
+#### [Session 1 — Setup Tock Tooling & First Boot on QEMU (Blink)](https://github.com/tock/tock/wiki/Tock-Book-Online-Series:-Session-1)
 **Outcome:** Boot Tock under QEMU, install/run a Rust app, see the event loop.
 
 **Presentation:** Tock overview; userspace vs kernel
@@ -57,7 +57,7 @@ git clone https://github.com/tock/libtock-c.git
 
 ---
 
-#### Session 2 — Multiple Apps on QEMU and `tockloader` Essentials (Blink + Buttons)
+#### [Session 2 — Multiple Apps on QEMU and `tockloader` Essentials (Blink + Buttons)](https://github.com/tock/tock/wiki/Tock-Book-Online-Series:-Session-2)
 **Outcome:** Run multiple apps; manage them with `tockloader`; observe interaction with capsules.
   
 **Presentation:** Processes, memory limits, and basic capsules (LEDs, Buttons).  
