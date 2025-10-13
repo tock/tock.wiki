@@ -11,24 +11,28 @@
     1. Async concepts used to support devices
 1. Tock components
     1. Kernel
-        1.  Policies
-        1.  Scheduler
-        1.  Syscall router
-    1. Hardware
+        1. Policies
+        1. Scheduler
+        1. Syscall router
+        1. [Configuration](https://book.tockos.org/doc/configuration.html)
+    1. Hardware Interface Layer (HIL)
     1. Drivers
     1. Capsules
+        1. Operations: command, subscribe, allow
+        1. Interact with hardware through HIL
         1. Examples: LEDs, buttons, timer
     1. Trust levels for different components
 1. Tock memory
+    1. [Memory overview](https://book.tockos.org/doc/memory_layout)
+        1. Flash (.text) (.relocate)
+        2. RAM kernel stack/data/bss - plus fixed regions per process (stack, data, heap, grant).
+    1. TBF file overview and header relation
+    1. Sample multiple program layout: | .text | .relocate | App0 [TBF + code] | App1 [TBF + code] | ... | 0xFF/0x00 pad |
+    1. [Kernel memory layout](https://book.tockos.org/doc/memory_layout.html)
 1. Tock processes
     1. Memory limits
 1. Boards
     1. Board crates: selects chips, instantiates capsules.
-
-Kernel configs https://book.tockos.org/doc/configuration.html
-Kernel memory layout https://book.tockos.org/doc/memory_layout.html
-Hands-on:
-
-Hands on Details:
+**Hands on Details**:
 Run the QEMU tutorial board https://book.tockos.org/getting_started.html
 Build and install a blink app; verify output; exit QEMU gracefully https://book.tockos.org/tutorials/06_qemu_libtockrs.html
