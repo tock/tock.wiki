@@ -16,11 +16,21 @@
         1. Syscall router
         1. [Configuration](https://book.tockos.org/doc/configuration.html)
     1. Hardware Interface Layer (HIL)
+        1. Common hardware resources: times, GPIO, I2C, SPI, etc
+        1. Example traits: kernel::hil::gpio::Pin, SpiMasterDevice
     1. Drivers
     1. Capsules
-        1. Operations: command, subscribe, allow
-        1. Interact with hardware through HIL
+        1. Interact with user applications
+            1. Capsules are identified by a drive number which are used by user applications when invoking a syscall
+            1. Implement the SyscallDriver trait which defines how they respond to system calls from applications.
+                1. Operations: command (direct), subscribe and allow (indirect)
+        1. Interact with hardware
+             1. Interact with hardware through HIL traits
+             1. Capsule policy/logic abstraction vs hardware driver mechanism 
+             1. Hardware platform independent if using HIL traits
         1. Examples: LEDs, buttons, timer
+        1. A fault in one capsule will not crash the kernel
+        1. Capsules do not share mutable state
     1. Trust levels for different components
 1. Tock memory
     1. [Memory overview](https://book.tockos.org/doc/memory_layout)
