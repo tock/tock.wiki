@@ -3,12 +3,13 @@
 
 **Presentation Details**
 1. Rust embedded ecosystem: bare metal, Oxide Computer's Hubris, Ariel OS
-1. Tock overview
-    1. Embedded single threaded operating system that  runs concurrent, mutually distrustful applications
+1. [Tock overview](https://book.tockos.org/doc/overview#tock-overview)
+    1. Embedded single threaded operating system that runs concurrent, mutually distrustful applications
     1. Not preemptive
     1. Kernel does not need a heap
     1. Need a no_std Rust mindset
     1. Async concepts used to support devices
+    1. Requires a processor that includes a memory protection unit (MPU).
 1. Tock components
     1. Kernel
         1. Policies
@@ -18,11 +19,12 @@
     1. Hardware Interface Layer (HIL)
         1. Common hardware resources: times, GPIO, I2C, SPI, etc
         1. Example traits: kernel::hil::gpio::Pin, SpiMasterDevice
-    1. Drivers
-    1. Capsules
+    1. Capsules as Drivers
+        1. Capsules implement drivers which are accessible via syscalls.
+        1. Code located in the capsule crate
         1. Interact with user applications
             1. Capsules are identified by a drive number which are used by user applications when invoking a syscall
-            1. Implement the SyscallDriver trait which defines how they respond to system calls from applications.
+            1. Implement the Syscall Driver trait which defines how they respond to system calls from applications.
                 1. Operations: command (direct), subscribe and allow (indirect)
         1. Interact with hardware
              1. Interact with hardware through HIL traits
