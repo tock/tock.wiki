@@ -1,0 +1,26 @@
+# Session 3 — Under the Hood: Syscalls, Upcalls and Data Movement (+ Debugging)
+**Outcome**: Understand `command`, `subscribe`, `allow`, `yield`; learn basic QEMU/VS Code debugging.
+
+**Presentation Details**
+1. [The kernel and syscalls](https://book.tockos.org/trd/trd104-syscalls.html)
+1. [syscall organization](https://github.com/tock/book/blob/master/src/doc/syscalls.md)
+    1. Administrative
+        1. Yield
+        1. Memop
+        1. Exit
+    1. Capsule-specific
+        1. Subscribe
+        1. Command
+        1. Read-Write Allow
+        1. Read-Only Allow
+1. Understanding context switches
+1. Example system call flow
+    1. How it is made
+    1. How the call is handled and routed by the Tock kernel [kernel.rs](https://github.com/tock/tock/blob/master/kernel/src/kernel.rs)
+
+
+- <https://book.tockos.org/trd/trd106-completion-codes.html>
+
+**Hands-on Details**
+- Trace a button press through **userspace → syscall → capsule → upcall → userspace** <https://book.tockos.org/tutorials/06_qemu_libtockrs> 
+- Set breakpoints in VS Code; step over/into; inspect registers/logs <https://book.tockos.org/development/vscode_debugging>
