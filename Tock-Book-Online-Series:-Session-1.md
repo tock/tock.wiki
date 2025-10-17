@@ -10,6 +10,7 @@
     1. Need a no_std Rust mindset
     1. Async concepts used to support devices
     1. Requires a processor that includes a memory protection unit (MPU).
+    1. Kernel and applications built and loaded separate, better manageability and separability 
 1. Tock components
     1. Kernel
         1. Policies
@@ -20,19 +21,22 @@
         1. Common hardware resources: times, GPIO, I2C, SPI, etc
         1. Example traits: kernel::hil::gpio::Pin, SpiMasterDevice
     1. Capsules as Drivers
+        1. Overview and examples: LEDs, buttons, timer
         1. Capsules implement drivers which are accessible via syscalls.
         1. Code located in the capsule crate
         1. Interact with user applications
             1. Capsules are identified by a drive number which are used by user applications when invoking a syscall
             1. Implement the Syscall Driver trait which defines how they respond to system calls from applications.
                 1. Operations: command (direct), subscribe and allow (indirect)
+        1. Interact with kernel
+            1. A fault in one capsule will not crash the kernel
+            1. Execution model is single threaded
+            1. Capsules do not share mutable state
+            1. Sensitive operations restricted by the kernel using [a capability system](https://github.com/tock/tock/blob/master/kernel/src/capabilities.rs)
         1. Interact with hardware
              1. Interact with hardware through HIL traits
              1. Capsule policy/logic abstraction vs hardware driver mechanism 
              1. Hardware platform independent if using HIL traits
-        1. Examples: LEDs, buttons, timer
-        1. A fault in one capsule will not crash the kernel
-        1. Capsules do not share mutable state
     1. Trust levels for different components
 1. Tock memory
     1. [Memory overview](https://book.tockos.org/doc/memory_layout)
@@ -43,6 +47,7 @@
     1. [Kernel memory layout](https://book.tockos.org/doc/memory_layout.html)
 1. Tock processes
     1. Memory limits
+    1. User applications vs services
 1. Boards
     1. Board crates: selects chips, instantiates capsules.
 **Hands on Details**:
