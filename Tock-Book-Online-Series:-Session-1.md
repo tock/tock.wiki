@@ -29,15 +29,24 @@
             1. Implement the Syscall Driver trait which defines how they respond to system calls from applications.
                 1. Operations: command (direct), subscribe and allow (indirect)
         1. Interact with kernel
-            1. A fault in one capsule will not crash the kernel
-            1. Execution model is single threaded
+            1. Execution model is running in the kernel's single thread event loop
+                1. A fault in one capsule can [block the kernel](https://www.tockos.org/documentation/design/)
+                1. All capsules run in the same loop
+            1. Isolated by Rust's type system not hardware memory protection
+                1. Cannot use unsafe operations or bypass type system
+                1. Language sandbox with compile time checks #![forbid(unsafe_code)]
             1. Capsules do not share mutable state
             1. Sensitive operations restricted by the kernel using [a capability system](https://github.com/tock/tock/blob/master/kernel/src/capabilities.rs)
         1. Interact with hardware
              1. Interact with hardware through HIL traits
              1. Capsule policy/logic abstraction vs hardware driver mechanism 
              1. Hardware platform independent if using HIL traits
+    1. User-space processes
+             1. Isolated with hardware memory protection.
     1. Trust levels for different components
+        1. Trusted: kernel and HAL
+        1. Privileged: Capsules
+        1. Unprivileged: User-space processes
 1. Tock memory
     1. [Memory overview](https://book.tockos.org/doc/memory_layout)
         1. Flash (.text) (.relocate)
