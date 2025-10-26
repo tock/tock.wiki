@@ -9,14 +9,20 @@
         1. Memop
         1. Exit
     1. Capsule-specific
+        1. Addressed by a driver number
         1. Subscribe
         1. Command
         1. Read-Write Allow
         1. Read-Only Allow
+1. SyscallDriver trait
+    1. Implemented by capsules to expose a system call interface to processes
 1. Understanding context switches
 1. Example system call flow
     1. How it is made
     1. How the call is handled and routed by the Tock kernel [kernel.rs](https://github.com/tock/tock/blob/master/kernel/src/kernel.rs)
+    1. Timer driver capsule
+        1. Implement command() to start or stop a timer
+        1. Use subscribe() register an upcall when the timer expires
 
 
 - <https://book.tockos.org/trd/trd106-completion-codes.html>
