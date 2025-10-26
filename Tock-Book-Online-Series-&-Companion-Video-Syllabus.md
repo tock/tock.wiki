@@ -70,7 +70,7 @@ git clone https://github.com/tock/libtock-c.git
 
 ---
 
-[#### Session 3 — Under the Hood: Syscalls, Upcalls and Data Movement (+ Debugging)](https://github.com/tock/tock/wiki/Tock-Book-Online-Series:-Session-3)
+#### [Session 3 — Under the Hood: Syscalls, Upcalls, Data Movement, and Debugging](https://github.com/tock/tock/wiki/Tock-Book-Online-Series:-Session-3)
 **Outcome:** Understand `command`, `subscribe`, `allow`, `yield`; learn basic QEMU/VS Code debugging.
   
 **Presentation:** Kernel tie-in: syscalls overview: yield, subscribe, command, allow.
