@@ -5,13 +5,15 @@
 1. [The kernel and syscalls](https://book.tockos.org/trd/trd104-syscalls.html)
 1. [syscall organization](https://github.com/tock/book/blob/master/src/doc/syscalls.md)
     1. Administrative
-        1. Yield
+        1. Yield - relinquish the CPU and wait for events
         1. Memop
         1. Exit
     1. Capsule-specific
         1. Addressed by a driver number
-        1. Subscribe
-        1. Command
+        1. Subscribe - register an upcall (userspace callback) for an event provided by the driver capsule
+        1. Command - ask a driver capsule to do something
+            1. Made up of a driver number, command number, two optional 32-bit arguments
+            1. Are synchronous and must return an integer result immediately [and not block the kernel](https://book.tockos.org/doc/syscalls#tock-system-call-types)
         1. Read-Write Allow
         1. Read-Only Allow
 1. SyscallDriver trait
