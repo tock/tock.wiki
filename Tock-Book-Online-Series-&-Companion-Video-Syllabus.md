@@ -44,7 +44,7 @@ git clone https://github.com/tock/libtock-c.git
 
 ### Section I — Understand Tock and its use cases using QEMU (Weeks 1–6)
 
-#### [Session 1 — Setup Tock Tooling & First Boot on QEMU (Blink)](https://github.com/tock/tock/wiki/Tock-Book-Online-Series:-Session-1)
+#### Session 1 — Setup Tock Tooling & First Boot on QEMU (Blink)
 **Outcome:** Boot Tock under QEMU, install/run a Rust app, see the event loop.
 
 **Presentation:** Tock overview; userspace vs kernel
@@ -57,7 +57,7 @@ git clone https://github.com/tock/libtock-c.git
 
 ---
 
-#### [Session 2 — Multiple Apps on QEMU and `tockloader` Essentials (Blink + Buttons)](https://github.com/tock/tock/wiki/Tock-Book-Online-Series:-Session-2)
+#### Session 2 — Multiple Apps on QEMU and `tockloader` Essentials (Blink + Buttons)
 **Outcome:** Run multiple apps; manage them with `tockloader`; observe interaction with capsules.
   
 **Presentation:** Processes, memory limits, and basic capsules (LEDs, Buttons).  
@@ -70,7 +70,7 @@ git clone https://github.com/tock/libtock-c.git
 
 ---
 
-#### [Session 3 — Under the Hood: Syscalls, Upcalls, Data Movement, and Debugging](https://github.com/tock/tock/wiki/Tock-Book-Online-Series:-Session-3)
+#### Session 3 — Under the Hood: Syscalls, Upcalls, Data Movement, and Debugging
 **Outcome:** Understand `command`, `subscribe`, `allow`, `yield`; learn basic QEMU/VS Code debugging.
   
 **Presentation:** Kernel tie-in: syscalls overview: yield, subscribe, command, allow.
